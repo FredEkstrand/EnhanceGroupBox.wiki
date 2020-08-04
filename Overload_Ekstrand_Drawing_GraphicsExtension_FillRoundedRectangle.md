@@ -1,0 +1,27 @@
+# GraphicsExtension.FillRoundedRectangle Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle">FillRoundedRectangle(Graphics, Brush, Rectangle, Int32)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_2">FillRoundedRectangle(Graphics, Brush, RectangleF, Int32)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_7">FillRoundedRectangle(Graphics, LinearGradientBrush, Rectangle, Int32)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_9">FillRoundedRectangle(Graphics, LinearGradientBrush, RectangleF, Int32)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_1">FillRoundedRectangle(Graphics, Brush, Rectangle, Int32, BorderCorners)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_3">FillRoundedRectangle(Graphics, Brush, RectangleF, Int32, BorderCorners)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_8">FillRoundedRectangle(Graphics, LinearGradientBrush, Rectangle, Int32, BorderCorners)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_10">FillRoundedRectangle(Graphics, LinearGradientBrush, RectangleF, Int32, BorderCorners)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_4">FillRoundedRectangle(Graphics, Brush, Int32, Int32, Int32, Int32, Int32)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_5">FillRoundedRectangle(Graphics, Brush, Single, Single, Single, Single, Single)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_11">FillRoundedRectangle(Graphics, LinearGradientBrush, Int32, Int32, Int32, Int32, Int32)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_12">FillRoundedRectangle(Graphics, LinearGradientBrush, Single, Single, Single, Single, Single)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_6">FillRoundedRectangle(Graphics, Brush, Single, Single, Single, Single, Single, BorderCorners)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Ekstrand_Drawing_GraphicsExtension_FillRoundedRectangle_13">FillRoundedRectangle(Graphics, LinearGradientBrush, Single, Single, Single, Single, Single, BorderCorners)</a></td><td>
+Fills a rounded rectangle with specified parameters.</td></tr></table>&nbsp;
+<a href="#graphicsextension.fillroundedrectangle-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Ekstrand_Drawing_GraphicsExtension">GraphicsExtension Class</a><br /><a href="N_Ekstrand_Drawing">Ekstrand.Drawing Namespace</a><br />
