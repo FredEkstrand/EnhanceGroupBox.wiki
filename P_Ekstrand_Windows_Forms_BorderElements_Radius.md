@@ -9,11 +9,17 @@ Gets or sets the radius for each corner.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(0)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public int Radius { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(0)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property Radius As Integer
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property Radius As Integer
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(0)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property int Radius {
 	int get () sealed;
 	void set (int value) sealed;
@@ -30,7 +39,13 @@ virtual property int Radius {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(0)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract Radius : int with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(0)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override Radius : int with get, set
 ```
 

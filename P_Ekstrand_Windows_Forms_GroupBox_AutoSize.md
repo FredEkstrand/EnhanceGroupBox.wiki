@@ -9,11 +9,17 @@ Gets or sets a value that indicates whether the GroupBox resizes based on its co
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[EditorBrowsableAttribute(EditorBrowsableState.Always)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public override bool AutoSize { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<EditorBrowsableAttribute(EditorBrowsableState.Always)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Overrides Property AutoSize As Boolean
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Overrides Property AutoSize As Boolean
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[EditorBrowsableAttribute(EditorBrowsableState::Always)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property bool AutoSize {
 	bool get () override;
 	void set (bool value) override;
@@ -30,7 +39,13 @@ virtual property bool AutoSize {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Always)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract AutoSize : bool with get, set
+[<BrowsableAttribute(true)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Always)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override AutoSize : bool with get, set
 ```
 

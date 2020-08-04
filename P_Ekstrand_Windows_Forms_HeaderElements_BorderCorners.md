@@ -9,11 +9,17 @@ Gets or sets the corners to have a rounded edge.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute("None")]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public BorderCorners BorderCorners { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute("None")>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property BorderCorners As BorderCorners
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property BorderCorners As BorderCorners
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(L"None")]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property BorderCorners BorderCorners {
 	BorderCorners get () sealed;
 	void set (BorderCorners value) sealed;
@@ -30,7 +39,13 @@ virtual property BorderCorners BorderCorners {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute("None")>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract BorderCorners : BorderCorners with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute("None")>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override BorderCorners : BorderCorners with get, set
 ```
 

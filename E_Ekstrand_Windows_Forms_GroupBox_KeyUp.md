@@ -9,17 +9,23 @@ Occurs when the user releases a key while the GroupBox control has focus.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
 public event KeyEventHandler KeyUp
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
 Public Event KeyUp As KeyEventHandler
 ```
 
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
  event KeyEventHandler^ KeyUp {
 	void add (KeyEventHandler^ value);
 	void remove (KeyEventHandler^ value);
@@ -28,6 +34,8 @@ public:
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 member KeyUp : IEvent<KeyEventHandler,
     KeyEventArgs>
 

@@ -9,11 +9,15 @@ Gets or sets the gradient start color.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public Color GradientStartColor { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property GradientStartColor As Color
 	Get
 	Set
@@ -22,6 +26,8 @@ Public Property GradientStartColor As Color
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property Color GradientStartColor {
 	Color get () sealed;
 	void set (Color value) sealed;
@@ -30,7 +36,11 @@ virtual property Color GradientStartColor {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract GradientStartColor : Color with get, set
+[<BrowsableAttribute(true)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override GradientStartColor : Color with get, set
 ```
 

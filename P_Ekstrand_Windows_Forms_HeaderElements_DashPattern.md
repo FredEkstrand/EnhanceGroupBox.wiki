@@ -9,11 +9,15 @@ Gets or sets an array of custom dashes and spaces.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Hidden)]
 public float[] DashPattern { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Hidden)>
 Public Property DashPattern As Single()
 	Get
 	Set
@@ -22,6 +26,8 @@ Public Property DashPattern As Single()
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Hidden)]
 virtual property array<float>^ DashPattern {
 	array<float>^ get () sealed;
 	void set (array<float>^ value) sealed;
@@ -30,7 +36,11 @@ virtual property array<float>^ DashPattern {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Hidden)>]
 abstract DashPattern : float32[] with get, set
+[<BrowsableAttribute(false)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Hidden)>]
 override DashPattern : float32[] with get, set
 ```
 

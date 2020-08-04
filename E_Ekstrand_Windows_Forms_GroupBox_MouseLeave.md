@@ -9,17 +9,23 @@ Occurs when the mouse pointer leaves the control.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
 public event EventHandler MouseLeave
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
 Public Event MouseLeave As EventHandler
 ```
 
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
  event EventHandler^ MouseLeave {
 	void add (EventHandler^ value);
 	void remove (EventHandler^ value);
@@ -28,6 +34,8 @@ public:
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 member MouseLeave : IEvent<EventHandler,
     EventArgs>
 

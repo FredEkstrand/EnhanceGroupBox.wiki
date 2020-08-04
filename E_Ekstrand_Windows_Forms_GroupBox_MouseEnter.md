@@ -9,17 +9,23 @@ Occurs when the mouse pointer enters the control.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
 public event EventHandler MouseEnter
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
 Public Event MouseEnter As EventHandler
 ```
 
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
  event EventHandler^ MouseEnter {
 	void add (EventHandler^ value);
 	void remove (EventHandler^ value);
@@ -28,6 +34,8 @@ public:
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 member MouseEnter : IEvent<EventHandler,
     EventArgs>
 

@@ -9,11 +9,17 @@ Gets or sets the gradient end color.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(typeof(Color), null)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public Color GradientEndColor { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(GetType(Color), Nothing)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property GradientEndColor As Color
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property GradientEndColor As Color
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(typeof(Color), nullptr)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property Color GradientEndColor {
 	Color get () sealed;
 	void set (Color value) sealed;
@@ -30,7 +39,13 @@ virtual property Color GradientEndColor {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(typeof(Color), null)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract GradientEndColor : Color with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(typeof(Color), null)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override GradientEndColor : Color with get, set
 ```
 

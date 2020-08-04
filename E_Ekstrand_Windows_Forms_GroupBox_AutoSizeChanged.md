@@ -9,17 +9,23 @@ Occurs when the value of the AutoSize property changes.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[EditorBrowsableAttribute(EditorBrowsableState.Always)]
 public event EventHandler AutoSizeChanged
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<EditorBrowsableAttribute(EditorBrowsableState.Always)>
 Public Event AutoSizeChanged As EventHandler
 ```
 
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[EditorBrowsableAttribute(EditorBrowsableState::Always)]
  event EventHandler^ AutoSizeChanged {
 	void add (EventHandler^ value);
 	void remove (EventHandler^ value);
@@ -28,6 +34,8 @@ public:
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Always)>]
 member AutoSizeChanged : IEvent<EventHandler,
     EventArgs>
 

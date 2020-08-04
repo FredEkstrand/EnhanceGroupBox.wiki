@@ -9,11 +9,17 @@ Gets or sets the image layout.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(ImageLayout.Tile)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public ImageLayout ImageLayout { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(ImageLayout.Tile)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property ImageLayout As ImageLayout
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property ImageLayout As ImageLayout
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(ImageLayout::Tile)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property ImageLayout ImageLayout {
 	ImageLayout get () sealed;
 	void set (ImageLayout value) sealed;
@@ -30,7 +39,13 @@ virtual property ImageLayout ImageLayout {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(ImageLayout.Tile)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract ImageLayout : ImageLayout with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(ImageLayout.Tile)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override ImageLayout : ImageLayout with get, set
 ```
 

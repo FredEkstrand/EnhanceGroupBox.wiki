@@ -9,11 +9,17 @@ Gets or sets the image inside the border area.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(null)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public Image Image { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(Nothing)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property Image As Image
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property Image As Image
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(nullptr)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property Image^ Image {
 	Image^ get () sealed;
 	void set (Image^ value) sealed;
@@ -30,7 +39,13 @@ virtual property Image^ Image {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(null)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract Image : Image with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(null)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override Image : Image with get, set
 ```
 

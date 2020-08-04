@@ -9,11 +9,13 @@ Gets or sets border items properties
 
 **C#**<br />
 ``` C#
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)]
 public BorderElements BorderElements { get; }
 ```
 
 **VB**<br />
 ``` VB
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)>
 Public ReadOnly Property BorderElements As BorderElements
 	Get
 ```
@@ -21,6 +23,7 @@ Public ReadOnly Property BorderElements As BorderElements
 **C++**<br />
 ``` C++
 public:
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Content)]
 property BorderElements^ BorderElements {
 	BorderElements^ get ();
 }
@@ -28,6 +31,7 @@ property BorderElements^ BorderElements {
 
 **F#**<br />
 ``` F#
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)>]
 member BorderElements : BorderElements with get
 
 ```

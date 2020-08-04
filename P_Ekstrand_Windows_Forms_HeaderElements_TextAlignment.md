@@ -9,11 +9,17 @@ Gets or sets the text aligment.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(BorderTextAlignment.TopLeft)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public BorderTextAlignment TextAlignment { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(BorderTextAlignment.TopLeft)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property TextAlignment As BorderTextAlignment
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property TextAlignment As BorderTextAlignment
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(BorderTextAlignment::TopLeft)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property BorderTextAlignment TextAlignment {
 	BorderTextAlignment get () sealed;
 	void set (BorderTextAlignment value) sealed;
@@ -30,7 +39,13 @@ virtual property BorderTextAlignment TextAlignment {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(BorderTextAlignment.TopLeft)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract TextAlignment : BorderTextAlignment with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(BorderTextAlignment.TopLeft)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override TextAlignment : BorderTextAlignment with get, set
 ```
 

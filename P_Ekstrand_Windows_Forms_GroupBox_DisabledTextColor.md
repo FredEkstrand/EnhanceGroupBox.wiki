@@ -9,11 +9,15 @@ Gets or sets text disabled color
 
 **C#**<br />
 ``` C#
+[DefaultValueAttribute("SystemColors.GrayText")]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public Color DisabledTextColor { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<DefaultValueAttribute("SystemColors.GrayText")>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property DisabledTextColor As Color
 	Get
 	Set
@@ -22,6 +26,8 @@ Public Property DisabledTextColor As Color
 **C++**<br />
 ``` C++
 public:
+[DefaultValueAttribute(L"SystemColors.GrayText")]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 property Color DisabledTextColor {
 	Color get ();
 	void set (Color value);
@@ -30,6 +36,8 @@ property Color DisabledTextColor {
 
 **F#**<br />
 ``` F#
+[<DefaultValueAttribute("SystemColors.GrayText")>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 member DisabledTextColor : Color with get, set
 
 ```

@@ -9,11 +9,15 @@ Gets or sets a value indicating whether the control can accept data that the use
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
 public override bool AllowDrop { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
 Public Overrides Property AllowDrop As Boolean
 	Get
 	Set
@@ -22,6 +26,8 @@ Public Overrides Property AllowDrop As Boolean
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
 virtual property bool AllowDrop {
 	bool get () override;
 	void set (bool value) override;
@@ -30,7 +36,11 @@ virtual property bool AllowDrop {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 abstract AllowDrop : bool with get, set
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 override AllowDrop : bool with get, set
 ```
 

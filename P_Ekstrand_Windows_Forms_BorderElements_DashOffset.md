@@ -9,11 +9,17 @@ Gets or sets the distance from the start of a line to the beginning of a dash pa
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(0f)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public float DashOffset { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(0F)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property DashOffset As Single
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property DashOffset As Single
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(0f)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property float DashOffset {
 	float get () sealed;
 	void set (float value) sealed;
@@ -30,7 +39,13 @@ virtual property float DashOffset {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(0f)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract DashOffset : float32 with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(0f)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override DashOffset : float32 with get, set
 ```
 

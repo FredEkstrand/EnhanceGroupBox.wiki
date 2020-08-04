@@ -9,17 +9,23 @@ Occurs when the value of the TabStop property changes.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
 public event EventHandler TabStopChanged
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
 Public Event TabStopChanged As EventHandler
 ```
 
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
  event EventHandler^ TabStopChanged {
 	void add (EventHandler^ value);
 	void remove (EventHandler^ value);
@@ -28,6 +34,8 @@ public:
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 member TabStopChanged : IEvent<EventHandler,
     EventArgs>
 

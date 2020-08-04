@@ -9,11 +9,13 @@ Gets or sets an array of custom dashes and spaces.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
 public float[] DashPattern { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
 Public Property DashPattern As Single()
 	Get
 	Set
@@ -22,6 +24,7 @@ Public Property DashPattern As Single()
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
 virtual property array<float>^ DashPattern {
 	array<float>^ get () sealed;
 	void set (array<float>^ value) sealed;
@@ -30,7 +33,9 @@ virtual property array<float>^ DashPattern {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
 abstract DashPattern : float32[] with get, set
+[<BrowsableAttribute(false)>]
 override DashPattern : float32[] with get, set
 ```
 

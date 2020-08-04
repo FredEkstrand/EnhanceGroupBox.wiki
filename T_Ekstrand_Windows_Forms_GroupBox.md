@@ -13,12 +13,22 @@ Represents a control that creates a container that has a border and a header for
 **C#**<br />
 ``` C#
 [SerializableAttribute]
+[ComVisibleAttribute(false)]
+[ClassInterfaceAttribute(ClassInterfaceType.AutoDispatch)]
+[DefaultEventAttribute("Enter")]
+[DefaultPropertyAttribute("Text")]
+[ToolboxBitmapAttribute(typeof(GroupBox), "Resources.GroupBox_16x")]
 public class GroupBox : Control
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
+<ComVisibleAttribute(false)>
+<ClassInterfaceAttribute(ClassInterfaceType.AutoDispatch)>
+<DefaultEventAttribute("Enter")>
+<DefaultPropertyAttribute("Text")>
+<ToolboxBitmapAttribute(GetType(GroupBox), "Resources.GroupBox_16x")>
 Public Class GroupBox
 	Inherits Control
 ```
@@ -26,12 +36,22 @@ Public Class GroupBox
 **C++**<br />
 ``` C++
 [SerializableAttribute]
+[ComVisibleAttribute(false)]
+[ClassInterfaceAttribute(ClassInterfaceType::AutoDispatch)]
+[DefaultEventAttribute(L"Enter")]
+[DefaultPropertyAttribute(L"Text")]
+[ToolboxBitmapAttribute(typeof(GroupBox), L"Resources.GroupBox_16x")]
 public ref class GroupBox : public Control
 ```
 
 **F#**<br />
 ``` F#
 [<SerializableAttribute>]
+[<ComVisibleAttribute(false)>]
+[<ClassInterfaceAttribute(ClassInterfaceType.AutoDispatch)>]
+[<DefaultEventAttribute("Enter")>]
+[<DefaultPropertyAttribute("Text")>]
+[<ToolboxBitmapAttribute(typeof(GroupBox), "Resources.GroupBox_16x")>]
 type GroupBox =  
     class
         inherit Control
@@ -280,7 +300,7 @@ Supports rendering to the specified bitmap.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/36cd312w" target="_blank">Control</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zbdewc0s" target="_blank">EndInvoke</a></td><td>
 Retrieves the return value of the asynchronous operation represented by the <a href="http://msdn2.microsoft.com/en-us/library/ft8a6455" target="_blank">IAsyncResult</a> passed.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/36cd312w" target="_blank">Control</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
-Determines whether the specified object is equal to the current object.
+Determines whether the specified <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> is equal to the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/az5741fh" target="_blank">Finalize</a></td><td>
 Releases unmanaged resources and performs other cleanup operations before the <a href="http://msdn2.microsoft.com/en-us/library/9wbadbce" target="_blank">Component</a> is reclaimed by garbage collection.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/9wbadbce" target="_blank">Component</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/y9kwh2ew" target="_blank">FindForm</a></td><td>
@@ -298,7 +318,7 @@ Retrieves the child control that is located at the specified coordinates, specif
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/36cd312w" target="_blank">Control</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/9xtf9w5f" target="_blank">GetContainerControl</a></td><td>
 Returns the next <a href="http://msdn2.microsoft.com/en-us/library/e7d2a552" target="_blank">ContainerControl</a> up the control's chain of parent controls.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/36cd312w" target="_blank">Control</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td>
-Serves as the default hash function.
+Serves as a hash function for a particular type.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/c6y7316f" target="_blank">GetLifetimeService</a></td><td>
 Retrieves the current lifetime service object that controls the lifetime policy for this instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/9k5e7h8k" target="_blank">GetNextControl</a></td><td>

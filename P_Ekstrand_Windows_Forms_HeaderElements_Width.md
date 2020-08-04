@@ -9,11 +9,17 @@ Gets or sets the width of the border.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(1)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public int Width { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(1)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property Width As Integer
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property Width As Integer
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(1)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property int Width {
 	int get () sealed;
 	void set (int value) sealed;
@@ -30,7 +39,13 @@ virtual property int Width {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(1)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract Width : int with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(1)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override Width : int with get, set
 ```
 

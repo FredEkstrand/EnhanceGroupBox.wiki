@@ -9,11 +9,13 @@ Gets or sets header properties
 
 **C#**<br />
 ``` C#
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)]
 public HeaderElements HeaderElements { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)>
 Public Property HeaderElements As HeaderElements
 	Get
 	Set
@@ -22,6 +24,7 @@ Public Property HeaderElements As HeaderElements
 **C++**<br />
 ``` C++
 public:
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Content)]
 property HeaderElements^ HeaderElements {
 	HeaderElements^ get ();
 	void set (HeaderElements^ value);
@@ -30,6 +33,7 @@ property HeaderElements^ HeaderElements {
 
 **F#**<br />
 ``` F#
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)>]
 member HeaderElements : HeaderElements with get, set
 
 ```

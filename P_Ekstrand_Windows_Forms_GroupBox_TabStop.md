@@ -9,11 +9,15 @@ Gets or sets a value that indicates whether the user can press the TAB key to gi
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
 public bool TabStop { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
 Public Property TabStop As Boolean
 	Get
 	Set
@@ -22,6 +26,8 @@ Public Property TabStop As Boolean
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
 property bool TabStop {
 	bool get ();
 	void set (bool value);
@@ -30,6 +36,8 @@ property bool TabStop {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 member TabStop : bool with get, set
 
 ```

@@ -9,11 +9,15 @@ Gets or sets color of the text background.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public Color BackColor { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property BackColor As Color
 	Get
 	Set
@@ -22,6 +26,8 @@ Public Property BackColor As Color
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property Color BackColor {
 	Color get () sealed;
 	void set (Color value) sealed;
@@ -30,7 +36,11 @@ virtual property Color BackColor {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract BackColor : Color with get, set
+[<BrowsableAttribute(true)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override BackColor : Color with get, set
 ```
 

@@ -9,11 +9,13 @@ Gets or sets inside border properties
 
 **C#**<br />
 ``` C#
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)]
 public InsideBorderElements InsideBorderElements { get; }
 ```
 
 **VB**<br />
 ``` VB
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)>
 Public ReadOnly Property InsideBorderElements As InsideBorderElements
 	Get
 ```
@@ -21,6 +23,7 @@ Public ReadOnly Property InsideBorderElements As InsideBorderElements
 **C++**<br />
 ``` C++
 public:
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Content)]
 property InsideBorderElements^ InsideBorderElements {
 	InsideBorderElements^ get ();
 }
@@ -28,6 +31,7 @@ property InsideBorderElements^ InsideBorderElements {
 
 **F#**<br />
 ``` F#
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Content)>]
 member InsideBorderElements : InsideBorderElements with get
 
 ```

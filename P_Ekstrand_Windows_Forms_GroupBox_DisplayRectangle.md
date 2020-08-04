@@ -9,11 +9,17 @@ Gets the rectangle that represents the display area of the control.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Hidden)]
 public override Rectangle DisplayRectangle { get; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Hidden)>
 Public Overrides ReadOnly Property DisplayRectangle As Rectangle
 	Get
 ```
@@ -21,6 +27,9 @@ Public Overrides ReadOnly Property DisplayRectangle As Rectangle
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Hidden)]
 virtual property Rectangle DisplayRectangle {
 	Rectangle get () override;
 }
@@ -28,7 +37,13 @@ virtual property Rectangle DisplayRectangle {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Hidden)>]
 abstract DisplayRectangle : Rectangle with get
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Hidden)>]
 override DisplayRectangle : Rectangle with get
 ```
 

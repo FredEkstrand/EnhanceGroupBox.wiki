@@ -9,11 +9,17 @@ Get or sets GroupBox Style used for rendering
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(GroupBoxStyle.Standard)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public GroupBoxStyle GroupBoxStyle { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(GroupBoxStyle.Standard)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property GroupBoxStyle As GroupBoxStyle
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property GroupBoxStyle As GroupBoxStyle
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(GroupBoxStyle::Standard)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 property GroupBoxStyle GroupBoxStyle {
 	GroupBoxStyle get ();
 	void set (GroupBoxStyle value);
@@ -30,6 +39,9 @@ property GroupBoxStyle GroupBoxStyle {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(GroupBoxStyle.Standard)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 member GroupBoxStyle : GroupBoxStyle with get, set
 
 ```

@@ -9,17 +9,23 @@ Occurs when the user presses a key while the GroupBox control has focus.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
 public event KeyPressEventHandler KeyPress
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
 Public Event KeyPress As KeyPressEventHandler
 ```
 
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
  event KeyPressEventHandler^ KeyPress {
 	void add (KeyPressEventHandler^ value);
 	void remove (KeyPressEventHandler^ value);
@@ -28,6 +34,8 @@ public:
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 member KeyPress : IEvent<KeyPressEventHandler,
     KeyPressEventArgs>
 

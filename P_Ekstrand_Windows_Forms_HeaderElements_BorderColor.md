@@ -9,11 +9,15 @@ Gets or sets color of the border in the text header area.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public Color BorderColor { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property BorderColor As Color
 	Get
 	Set
@@ -22,6 +26,8 @@ Public Property BorderColor As Color
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property Color BorderColor {
 	Color get () sealed;
 	void set (Color value) sealed;
@@ -30,7 +36,11 @@ virtual property Color BorderColor {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract BorderColor : Color with get, set
+[<BrowsableAttribute(true)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override BorderColor : Color with get, set
 ```
 

@@ -9,17 +9,23 @@ Occurs when the user double-clicks the GroupBox control with the mouse.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState.Advanced)]
 public event MouseEventHandler MouseDoubleClick
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(false)>
+<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>
 Public Event MouseDoubleClick As MouseEventHandler
 ```
 
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(false)]
+[EditorBrowsableAttribute(EditorBrowsableState::Advanced)]
  event MouseEventHandler^ MouseDoubleClick {
 	void add (MouseEventHandler^ value);
 	void remove (MouseEventHandler^ value);
@@ -28,6 +34,8 @@ public:
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(false)>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Advanced)>]
 member MouseDoubleClick : IEvent<MouseEventHandler,
     MouseEventArgs>
 

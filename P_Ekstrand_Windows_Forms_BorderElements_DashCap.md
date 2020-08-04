@@ -9,11 +9,17 @@ Specifies the type of graphic shape to use on both ends of each dash in a dashed
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(DashCap.Flat)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public DashCap DashCap { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(DashCap.Flat)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property DashCap As DashCap
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property DashCap As DashCap
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(DashCap::Flat)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property DashCap DashCap {
 	DashCap get () sealed;
 	void set (DashCap value) sealed;
@@ -30,7 +39,13 @@ virtual property DashCap DashCap {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(DashCap.Flat)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract DashCap : DashCap with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(DashCap.Flat)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override DashCap : DashCap with get, set
 ```
 

@@ -9,11 +9,17 @@ Gets or sets the style used for dashed lines drawn.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(DashStyle.Solid)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public DashStyle DashStyle { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(DashStyle.Solid)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property DashStyle As DashStyle
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property DashStyle As DashStyle
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(DashStyle::Solid)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property DashStyle DashStyle {
 	DashStyle get () sealed;
 	void set (DashStyle value) sealed;
@@ -30,7 +39,13 @@ virtual property DashStyle DashStyle {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(DashStyle.Solid)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract DashStyle : DashStyle with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(DashStyle.Solid)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override DashStyle : DashStyle with get, set
 ```
 

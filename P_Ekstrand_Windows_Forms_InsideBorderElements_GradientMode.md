@@ -9,11 +9,17 @@ Gets or sets the gradient mode.
 
 **C#**<br />
 ``` C#
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(EnhanceGroupBoxGradientMode.None)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)]
 public EnhanceGroupBoxGradientMode GradientMode { get; set; }
 ```
 
 **VB**<br />
 ``` VB
+<BrowsableAttribute(true)>
+<DefaultValueAttribute(EnhanceGroupBoxGradientMode.None)>
+<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>
 Public Property GradientMode As EnhanceGroupBoxGradientMode
 	Get
 	Set
@@ -22,6 +28,9 @@ Public Property GradientMode As EnhanceGroupBoxGradientMode
 **C++**<br />
 ``` C++
 public:
+[BrowsableAttribute(true)]
+[DefaultValueAttribute(EnhanceGroupBoxGradientMode::None)]
+[DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility::Visible)]
 virtual property EnhanceGroupBoxGradientMode GradientMode {
 	EnhanceGroupBoxGradientMode get () sealed;
 	void set (EnhanceGroupBoxGradientMode value) sealed;
@@ -30,7 +39,13 @@ virtual property EnhanceGroupBoxGradientMode GradientMode {
 
 **F#**<br />
 ``` F#
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(EnhanceGroupBoxGradientMode.None)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 abstract GradientMode : EnhanceGroupBoxGradientMode with get, set
+[<BrowsableAttribute(true)>]
+[<DefaultValueAttribute(EnhanceGroupBoxGradientMode.None)>]
+[<DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility.Visible)>]
 override GradientMode : EnhanceGroupBoxGradientMode with get, set
 ```
 
